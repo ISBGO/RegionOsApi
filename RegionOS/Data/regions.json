@@ -1,0 +1,915 @@
+{
+  "regions": [
+    {
+      "id": "cancun-77500",
+      "pais": "Mexico",
+      "ciudad": "Cancun",
+      "estado": "Quintana Roo",
+      "codigoPostal": "77500",
+      "region": {
+        "nombre": "Cancún Centro",
+        "pais": "Mexico",
+        "estado": "Quintana Roo",
+        "ciudad": "Cancun",
+        "codigoPostal": "77500",
+        "tipo": "Urbana Turística",
+        "poblacion": 888797,
+        "superficieKm2": 1664,
+        "densidadPoblacional": 534.1,
+        "coordenadas": { "lat": 21.1619, "lng": -86.8515 }
+      },
+      "indicadores": {
+        "pibPerCapitaUsd": 14200,
+        "tasaDesempleo": 4.1,
+        "indiceDesarrolloHumano": 0.79,
+        "gini": 0.44,
+        "tasaAlfabetizacion": 97.5,
+        "coberturaServiciosSalud": 65.2,
+        "accesoAguaPotable": 82.4,
+        "calidadAireAqi": 38,
+        "porcentajePoblacionJoven": 34.2,
+        "tasaCrecimientoPoblacional": 2.8
+      },
+      "recursos": [
+        {
+          "nombre": "Zona Hotelera",
+          "tipo": "Infraestructura Turística",
+          "descripcion": "Corredor hotelero de clase mundial con más de 30,000 cuartos disponibles.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Puerto de Cancún",
+          "tipo": "Infraestructura Marítima",
+          "descripcion": "Terminal de cruceros con capacidad para embarcaciones de gran calado.",
+          "disponibilidad": "Media"
+        },
+        {
+          "nombre": "Mano de obra calificada en turismo",
+          "tipo": "Capital Humano",
+          "descripcion": "Amplia oferta laboral con experiencia en hotelería, gastronomía y atención al cliente.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Aeropuerto Internacional de Cancún",
+          "tipo": "Infraestructura de Transporte",
+          "descripcion": "Uno de los aeropuertos con mayor tráfico de pasajeros internacionales en México.",
+          "disponibilidad": "Alta"
+        }
+      ],
+      "negocios": [
+        { "sector": "Turismo y Hotelería", "cantidadEstimada": 3200, "predominancia": "Alta", "porcentajeDelTotal": 38.5 },
+        { "sector": "Comercio al por menor", "cantidadEstimada": 2100, "predominancia": "Media", "porcentajeDelTotal": 25.3 },
+        { "sector": "Restaurantes y Alimentos", "cantidadEstimada": 1800, "predominancia": "Media", "porcentajeDelTotal": 21.7 },
+        { "sector": "Servicios Profesionales", "cantidadEstimada": 620, "predominancia": "Baja", "porcentajeDelTotal": 7.5 },
+        { "sector": "Construcción e Inmobiliario", "cantidadEstimada": 580, "predominancia": "Baja", "porcentajeDelTotal": 7.0 }
+      ],
+      "escaseces": [
+        {
+          "area": "Agua Potable",
+          "descripcion": "Abastecimiento insuficiente en colonias periféricas; dependencia de pipas durante temporada alta.",
+          "severidad": "Alta",
+          "poblacionAfectada": "~180,000 habitantes"
+        },
+        {
+          "area": "Vivienda Asequible",
+          "descripcion": "Alto costo de renta expulsa a trabajadores del sector servicios hacia municipios aledaños.",
+          "severidad": "Alta",
+          "poblacionAfectada": "~250,000 trabajadores"
+        },
+        {
+          "area": "Gestión de Residuos Sólidos",
+          "descripcion": "Capacidad de relleno sanitario al límite; falta infraestructura de reciclaje a escala.",
+          "severidad": "Media",
+          "poblacionAfectada": "Ciudad completa"
+        }
+      ],
+      "oportunidades": [
+        {
+          "id": "opp-cancun-001",
+          "titulo": "Economía Circular del Sector Hotelero",
+          "sector": "Medio Ambiente / Turismo",
+          "descripcion": "Implementar sistemas de gestión de residuos y energía renovable en la zona hotelera para reducir costos operativos y mejorar imagen ESG.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "1-2 años",
+          "confianza": 87,
+          "planes": [
+            {
+              "id": "opp-cancun-001-plan-basico",
+              "nombre": "Programa de Reciclaje Básico",
+              "presupuestoMinimo": 150000,
+              "presupuestoMaximo": 400000,
+              "empleosGenerados": 4,
+              "tiempoImplementacionMeses": 3,
+              "equipamiento": ["Contenedores de separación", "Compactadora manual", "Vehículo de recolección", "Software de trazabilidad básico"]
+            },
+            {
+              "id": "opp-cancun-001-plan-medio",
+              "nombre": "Sistema Solar + Reciclaje",
+              "presupuestoMinimo": 400000,
+              "presupuestoMaximo": 1500000,
+              "empleosGenerados": 10,
+              "tiempoImplementacionMeses": 6,
+              "equipamiento": ["Paneles solares 50 kW", "Planta de compostaje", "Sistema de monitoreo energético", "Vehículo eléctrico de recolección"]
+            },
+            {
+              "id": "opp-cancun-001-plan-premium",
+              "nombre": "Certificación ESG Integral",
+              "presupuestoMinimo": 2000000,
+              "presupuestoMaximo": 6000000,
+              "empleosGenerados": 25,
+              "tiempoImplementacionMeses": 14,
+              "equipamiento": ["Planta solar 200 kW", "Planta de tratamiento de aguas grises", "Biodigestor", "ERP de sostenibilidad", "Flota de vehículos eléctricos"]
+            }
+          ]
+        },
+        {
+          "id": "opp-cancun-002",
+          "titulo": "Hub de Tecnología para el Turismo",
+          "sector": "Tecnología / Turismo",
+          "descripcion": "Desarrollar un ecosistema de startups enfocadas en soluciones TravelTech, aprovechando la conectividad y el flujo internacional.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Media",
+          "horizonteTemporal": "2-4 años",
+          "confianza": 74,
+          "planes": [
+            {
+              "id": "opp-cancun-002-plan-basico",
+              "nombre": "Coworking TravelTech",
+              "presupuestoMinimo": 200000,
+              "presupuestoMaximo": 600000,
+              "empleosGenerados": 5,
+              "tiempoImplementacionMeses": 2,
+              "equipamiento": ["Mobiliario de coworking", "Internet fibra 1 Gbps", "Sala de reuniones", "Streaming/videoconferencia"]
+            },
+            {
+              "id": "opp-cancun-002-plan-medio",
+              "nombre": "Aceleradora TravelTech",
+              "presupuestoMinimo": 600000,
+              "presupuestoMaximo": 2500000,
+              "empleosGenerados": 18,
+              "tiempoImplementacionMeses": 8,
+              "equipamiento": ["Laboratorio de prototipado", "Servidor local / edge computing", "Estudio de UX/UI", "Programa de mentoría", "Fondo semilla MXN 500k"]
+            },
+            {
+              "id": "opp-cancun-002-plan-premium",
+              "nombre": "Hub Internacional TravelTech",
+              "presupuestoMinimo": 4000000,
+              "presupuestoMaximo": 12000000,
+              "empleosGenerados": 60,
+              "tiempoImplementacionMeses": 20,
+              "equipamiento": ["Edificio dedicado", "Data center local", "Fondo de inversión propio", "Red de VCs internacionales", "Visa fast-track para fundadores extranjeros"]
+            }
+          ]
+        },
+        {
+          "id": "opp-cancun-003",
+          "titulo": "Planta Desalinizadora Modular",
+          "sector": "Infraestructura Hídrica",
+          "descripcion": "Resolver la escasez de agua mediante desalinización solar, atendiendo a colonias periféricas y hoteles boutique.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Media",
+          "horizonteTemporal": "3-5 años",
+          "confianza": 68,
+          "planes": [
+            {
+              "id": "opp-cancun-003-plan-basico",
+              "nombre": "Módulo Piloto Comunitario",
+              "presupuestoMinimo": 500000,
+              "presupuestoMaximo": 1500000,
+              "empleosGenerados": 5,
+              "tiempoImplementacionMeses": 6,
+              "equipamiento": ["Módulo desalinizador 5 m³/h", "Panel solar 30 kW", "Tanque almacenamiento 50,000 L", "Sistema de distribución básico"]
+            },
+            {
+              "id": "opp-cancun-003-plan-medio",
+              "nombre": "Planta de Colonia",
+              "presupuestoMinimo": 2500000,
+              "presupuestoMaximo": 7000000,
+              "empleosGenerados": 18,
+              "tiempoImplementacionMeses": 14,
+              "equipamiento": ["Planta desalinizadora 50 m³/h", "Energía solar 150 kW", "Red de distribución", "Sistema SCADA de monitoreo", "Laboratorio de calidad del agua"]
+            },
+            {
+              "id": "opp-cancun-003-plan-premium",
+              "nombre": "Planta Industrial Regional",
+              "presupuestoMinimo": 10000000,
+              "presupuestoMaximo": 30000000,
+              "empleosGenerados": 45,
+              "tiempoImplementacionMeses": 28,
+              "equipamiento": ["Planta 500 m³/h", "Parque solar 1 MW", "Red municipal de distribución", "Centro de control digital", "Planta de mineralización"]
+            }
+          ]
+        },
+        {
+          "id": "opp-cancun-004",
+          "titulo": "Turismo de Bienestar y Salud",
+          "sector": "Turismo / Salud",
+          "descripcion": "Diversificar la oferta turística hacia wellness, retiros de salud y medicina integrativa, aprovechando la infraestructura existente.",
+          "impactoPotencial": "Medio",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "1-2 años",
+          "confianza": 82,
+          "planes": [
+            {
+              "id": "opp-cancun-004-plan-basico",
+              "nombre": "Spa Boutique",
+              "presupuestoMinimo": 250000,
+              "presupuestoMaximo": 700000,
+              "empleosGenerados": 6,
+              "tiempoImplementacionMeses": 3,
+              "equipamiento": ["Mobiliario spa", "Jacuzzi exterior", "Equipamiento de masajes", "Sistema de reservas online", "Productos orgánicos locales"]
+            },
+            {
+              "id": "opp-cancun-004-plan-medio",
+              "nombre": "Centro de Bienestar Integral",
+              "presupuestoMinimo": 700000,
+              "presupuestoMaximo": 2500000,
+              "empleosGenerados": 20,
+              "tiempoImplementacionMeses": 7,
+              "equipamiento": ["Alberca de hidroterapia", "Sala de yoga/meditación", "Consultorio médico", "Cámara hiperbárica", "Cocina terapéutica", "App de seguimiento"]
+            },
+            {
+              "id": "opp-cancun-004-plan-premium",
+              "nombre": "Resort Wellness Premium",
+              "presupuestoMinimo": 4000000,
+              "presupuestoMaximo": 18000000,
+              "empleosGenerados": 70,
+              "tiempoImplementacionMeses": 20,
+              "equipamiento": ["Cabañas bioclimáticas", "Spa médico certificado", "Centro de investigación bienestar", "Clínica antienvejecimiento", "Helipad para traslados VIP", "Plataforma digital de salud personalizada"]
+            }
+          ]
+        },
+        {
+          "id": "opp-cancun-005",
+          "titulo": "Corredor de Vivienda para Trabajadores",
+          "sector": "Vivienda / Social",
+          "descripcion": "Desarrollo de vivienda vertical asequible cerca de las zonas de empleo con subsidio público-privado.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Media",
+          "horizonteTemporal": "2-3 años",
+          "confianza": 71,
+          "planes": [
+            {
+              "id": "opp-cancun-005-plan-basico",
+              "nombre": "Conjunto Habitacional 30 Unidades",
+              "presupuestoMinimo": 1500000,
+              "presupuestoMaximo": 4000000,
+              "empleosGenerados": 30,
+              "tiempoImplementacionMeses": 10,
+              "equipamiento": ["Materiales construcción", "Instalaciones hidráulicas/eléctricas", "Áreas comunes básicas", "Estacionamiento"]
+            },
+            {
+              "id": "opp-cancun-005-plan-medio",
+              "nombre": "Torre Habitacional 120 Unidades",
+              "presupuestoMinimo": 6000000,
+              "presupuestoMaximo": 16000000,
+              "empleosGenerados": 90,
+              "tiempoImplementacionMeses": 20,
+              "equipamiento": ["Torre 8 pisos", "Área de lavandería", "Guardería comunitaria", "Comercio en planta baja", "Seguridad 24h"]
+            },
+            {
+              "id": "opp-cancun-005-plan-premium",
+              "nombre": "Desarrollo Urbano Mixto 500 Unidades",
+              "presupuestoMinimo": 30000000,
+              "presupuestoMaximo": 80000000,
+              "empleosGenerados": 350,
+              "tiempoImplementacionMeses": 40,
+              "equipamiento": ["Complejo residencial mixto", "Escuela interna", "Centro médico", "Comercios y oficinas", "Parque urbano", "Movilidad eléctrica interna"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdmx-06600",
+      "pais": "Mexico",
+      "ciudad": "Ciudad de Mexico",
+      "estado": "Ciudad de Mexico",
+      "codigoPostal": "06600",
+      "region": {
+        "nombre": "Centro Histórico CDMX",
+        "pais": "Mexico",
+        "estado": "Ciudad de Mexico",
+        "ciudad": "Ciudad de Mexico",
+        "codigoPostal": "06600",
+        "tipo": "Metropolitana",
+        "poblacion": 9209944,
+        "superficieKm2": 1495,
+        "densidadPoblacional": 6159.3,
+        "coordenadas": { "lat": 19.4326, "lng": -99.1332 }
+      },
+      "indicadores": {
+        "pibPerCapitaUsd": 22800,
+        "tasaDesempleo": 5.8,
+        "indiceDesarrolloHumano": 0.87,
+        "gini": 0.49,
+        "tasaAlfabetizacion": 98.9,
+        "coberturaServiciosSalud": 78.3,
+        "accesoAguaPotable": 88.1,
+        "calidadAireAqi": 98,
+        "porcentajePoblacionJoven": 28.4,
+        "tasaCrecimientoPoblacional": 0.4
+      },
+      "recursos": [
+        {
+          "nombre": "Capital Humano Altamente Calificado",
+          "tipo": "Capital Humano",
+          "descripcion": "Mayor concentración de profesionistas, investigadores y talento tecnológico del país.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Ecosistema de Startups",
+          "tipo": "Ecosistema Empresarial",
+          "descripcion": "Mayor concentración de startups y fondos de capital de riesgo en Latinoamérica.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Red de Metro y Transporte Público",
+          "tipo": "Infraestructura de Transporte",
+          "descripcion": "Sistema de metro con 12 líneas y más de 4 millones de viajes diarios.",
+          "disponibilidad": "Media"
+        },
+        {
+          "nombre": "Patrimonio Cultural UNESCO",
+          "tipo": "Recurso Cultural",
+          "descripcion": "Centro Histórico reconocido como Patrimonio de la Humanidad.",
+          "disponibilidad": "Alta"
+        }
+      ],
+      "negocios": [
+        { "sector": "Servicios Financieros y Tecnología", "cantidadEstimada": 45200, "predominancia": "Alta", "porcentajeDelTotal": 29.1 },
+        { "sector": "Comercio al por menor", "cantidadEstimada": 38600, "predominancia": "Alta", "porcentajeDelTotal": 24.9 },
+        { "sector": "Restaurantes y Entretenimiento", "cantidadEstimada": 28400, "predominancia": "Media", "porcentajeDelTotal": 18.3 },
+        { "sector": "Manufactura y Logística", "cantidadEstimada": 22100, "predominancia": "Media", "porcentajeDelTotal": 14.2 },
+        { "sector": "Salud y Educación Privada", "cantidadEstimada": 21100, "predominancia": "Media", "porcentajeDelTotal": 13.6 }
+      ],
+      "escaseces": [
+        {
+          "area": "Calidad del Aire",
+          "descripcion": "AQI persistentemente en zona de riesgo; ozono y partículas PM2.5 sobre límites saludables.",
+          "severidad": "Alta",
+          "poblacionAfectada": "9 millones de habitantes"
+        },
+        {
+          "area": "Agua Potable",
+          "descripcion": "Sistema Cutzamala opera al 42% de capacidad; hundimiento del suelo agrava la red.",
+          "severidad": "Alta",
+          "poblacionAfectada": "~2.5 millones de habitantes"
+        },
+        {
+          "area": "Movilidad Urbana",
+          "descripcion": "CDMX ocupa lugar 8 en ciudades con mayor congestionamiento vial a nivel mundial.",
+          "severidad": "Alta",
+          "poblacionAfectada": "4 millones de automovilistas"
+        }
+      ],
+      "oportunidades": [
+        {
+          "id": "opp-cdmx-001",
+          "titulo": "Infraestructura Verde Urbana",
+          "sector": "Medio Ambiente / Urbanismo",
+          "descripcion": "Tejados verdes, parques lineales y corredores arbolados para mitigar el efecto isla de calor y mejorar la calidad del aire.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "1-3 años",
+          "confianza": 85,
+          "planes": [
+            {
+              "id": "opp-cdmx-001-plan-basico",
+              "nombre": "Tejados Verdes en Edificios Públicos",
+              "presupuestoMinimo": 300000,
+              "presupuestoMaximo": 900000,
+              "empleosGenerados": 8,
+              "tiempoImplementacionMeses": 4,
+              "equipamiento": ["Sustrato para azoteas verdes", "Sistema de riego por goteo", "Plantas nativas", "Impermeabilizante ecológico"]
+            },
+            {
+              "id": "opp-cdmx-001-plan-medio",
+              "nombre": "Corredor Verde de Colonia",
+              "presupuestoMinimo": 1000000,
+              "presupuestoMaximo": 3500000,
+              "empleosGenerados": 25,
+              "tiempoImplementacionMeses": 10,
+              "equipamiento": ["Árboles y jardineras urbanas", "Bancas y mobiliario urbano sostenible", "Pavimento permeable", "Sensores de calidad del aire", "Sistema de captación pluvial"]
+            },
+            {
+              "id": "opp-cdmx-001-plan-premium",
+              "nombre": "Red de Infraestructura Verde Delegacional",
+              "presupuestoMinimo": 8000000,
+              "presupuestoMaximo": 25000000,
+              "empleosGenerados": 120,
+              "tiempoImplementacionMeses": 24,
+              "equipamiento": ["Parques lineales km", "Bosque urbano", "Humedales artificiales", "Red de sensores IoT", "Plataforma de monitoreo ambiental", "Centro de educación ambiental"]
+            }
+          ]
+        },
+        {
+          "id": "opp-cdmx-002",
+          "titulo": "Captación de Agua de Lluvia a Escala",
+          "sector": "Infraestructura Hídrica",
+          "descripcion": "Programa masivo de cisternas de captación pluvial en edificios públicos y privados para reducir dependencia externa.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "2-4 años",
+          "confianza": 88,
+          "planes": [
+            {
+              "id": "opp-cdmx-002-plan-basico",
+              "nombre": "Cisterna Residencial",
+              "presupuestoMinimo": 25000,
+              "presupuestoMaximo": 80000,
+              "empleosGenerados": 2,
+              "tiempoImplementacionMeses": 1,
+              "equipamiento": ["Cisterna 10,000 L", "Filtro de primeras lluvias", "Bomba eléctrica", "Kit de conexión a red interna"]
+            },
+            {
+              "id": "opp-cdmx-002-plan-medio",
+              "nombre": "Sistema de Captación Edificio Corporativo",
+              "presupuestoMinimo": 200000,
+              "presupuestoMaximo": 600000,
+              "empleosGenerados": 6,
+              "tiempoImplementacionMeses": 3,
+              "equipamiento": ["Cisterna 100,000 L", "Sistema de filtración en 3 etapas", "Monitoreo de nivel digital", "Red de distribución interna", "Panel solar para bomba"]
+            },
+            {
+              "id": "opp-cdmx-002-plan-premium",
+              "nombre": "Red de Captación Barrial",
+              "presupuestoMinimo": 3000000,
+              "presupuestoMaximo": 9000000,
+              "empleosGenerados": 40,
+              "tiempoImplementacionMeses": 18,
+              "equipamiento": ["Red de cisternas interconectadas", "Planta de purificación UV", "Sistema SCADA", "Infraestructura de distribución", "App de consumo ciudadano"]
+            }
+          ]
+        },
+        {
+          "id": "opp-cdmx-003",
+          "titulo": "Movilidad Eléctrica Compartida",
+          "sector": "Transporte / Tecnología",
+          "descripcion": "Expansión de infraestructura para vehículos eléctricos compartidos y microtransporte de última milla.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "1-2 años",
+          "confianza": 83,
+          "planes": [
+            {
+              "id": "opp-cdmx-003-plan-basico",
+              "nombre": "Flotilla de 20 Scooters Eléctricos",
+              "presupuestoMinimo": 400000,
+              "presupuestoMaximo": 1000000,
+              "empleosGenerados": 5,
+              "tiempoImplementacionMeses": 2,
+              "equipamiento": ["20 scooters eléctricos", "10 estaciones de carga", "App de geolocalización", "Cascos compartidos con higienizador"]
+            },
+            {
+              "id": "opp-cdmx-003-plan-medio",
+              "nombre": "Red de Micromovilidad de Colonia",
+              "presupuestoMinimo": 1500000,
+              "presupuestoMaximo": 4500000,
+              "empleosGenerados": 22,
+              "tiempoImplementacionMeses": 6,
+              "equipamiento": ["100 bicicletas eléctricas", "50 scooters", "30 estaciones inteligentes", "Plataforma de pagos integrada", "Centro de mantenimiento"]
+            },
+            {
+              "id": "opp-cdmx-003-plan-premium",
+              "nombre": "Ecosistema de Movilidad Cero Emisiones",
+              "presupuestoMinimo": 12000000,
+              "presupuestoMaximo": 40000000,
+              "empleosGenerados": 150,
+              "tiempoImplementacionMeses": 18,
+              "equipamiento": ["500 vehículos eléctricos mixtos", "200 estaciones de carga rápida", "Minibuses eléctricos feeder", "Plataforma MaaS (Mobility as a Service)", "Centro logístico eléctrico", "Integración con CDMX Digital"]
+            }
+          ]
+        },
+        {
+          "id": "opp-cdmx-004",
+          "titulo": "Hub Fintech Latinoamérica",
+          "sector": "Tecnología / Finanzas",
+          "descripcion": "Consolidar CDMX como el principal centro Fintech de la región con regulación sandbox y aceleradoras especializadas.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "2-3 años",
+          "confianza": 91,
+          "planes": [
+            {
+              "id": "opp-cdmx-004-plan-basico",
+              "nombre": "Comunidad Fintech",
+              "presupuestoMinimo": 300000,
+              "presupuestoMaximo": 800000,
+              "empleosGenerados": 6,
+              "tiempoImplementacionMeses": 2,
+              "equipamiento": ["Espacio coworking especializado", "Membresías sandbox CNBV", "Eventos mensuales de networking", "Plataforma de comunidad digital"]
+            },
+            {
+              "id": "opp-cdmx-004-plan-medio",
+              "nombre": "Aceleradora Fintech",
+              "presupuestoMinimo": 2000000,
+              "presupuestoMaximo": 6000000,
+              "empleosGenerados": 35,
+              "tiempoImplementacionMeses": 8,
+              "equipamiento": ["Laboratorio de APIs bancarias", "Fondo semilla MXN 5M", "Programa de mentoría con execs bancarios", "Licencias sandbox regulatorio", "Demo day internacional"]
+            },
+            {
+              "id": "opp-cdmx-004-plan-premium",
+              "nombre": "Centro Internacional Fintech",
+              "presupuestoMinimo": 20000000,
+              "presupuestoMaximo": 60000000,
+              "empleosGenerados": 300,
+              "tiempoImplementacionMeses": 24,
+              "equipamiento": ["Torre Fintech dedicada", "Fondo de inversión USD 50M", "Oficinas de representación LATAM", "Centro de ciberseguridad financiera", "Blockchain lab", "Instituto de educación financiera"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guadalajara-44100",
+      "pais": "Mexico",
+      "ciudad": "Guadalajara",
+      "estado": "Jalisco",
+      "codigoPostal": "44100",
+      "region": {
+        "nombre": "Guadalajara Centro",
+        "pais": "Mexico",
+        "estado": "Jalisco",
+        "ciudad": "Guadalajara",
+        "codigoPostal": "44100",
+        "tipo": "Urbana Industrial / Tecnológica",
+        "poblacion": 1495182,
+        "superficieKm2": 151,
+        "densidadPoblacional": 9902.0,
+        "coordenadas": { "lat": 20.6597, "lng": -103.3496 }
+      },
+      "indicadores": {
+        "pibPerCapitaUsd": 16400,
+        "tasaDesempleo": 3.9,
+        "indiceDesarrolloHumano": 0.82,
+        "gini": 0.43,
+        "tasaAlfabetizacion": 98.2,
+        "coberturaServiciosSalud": 72.1,
+        "accesoAguaPotable": 91.3,
+        "calidadAireAqi": 65,
+        "porcentajePoblacionJoven": 31.8,
+        "tasaCrecimientoPoblacional": 1.2
+      },
+      "recursos": [
+        {
+          "nombre": "Silicon Valley Mexicano",
+          "tipo": "Ecosistema Tecnológico",
+          "descripcion": "Cluster tecnológico con presencia de IBM, Intel, Oracle, HP y más de 600 empresas de TI.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Universidades de Alto Nivel",
+          "tipo": "Capital Humano",
+          "descripcion": "ITESO, UdeG, TEC de Monterrey GDL generan más de 15,000 ingenieros y diseñadores anuales.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Industria Creativa y Diseño",
+          "tipo": "Capital Cultural",
+          "descripcion": "Reconocida como Ciudad Creativa UNESCO; fuerte industria de moda, cine y artes.",
+          "disponibilidad": "Alta"
+        }
+      ],
+      "negocios": [
+        { "sector": "Tecnología e Información", "cantidadEstimada": 8400, "predominancia": "Alta", "porcentajeDelTotal": 32.1 },
+        { "sector": "Manufactura y Electrónica", "cantidadEstimada": 5200, "predominancia": "Alta", "porcentajeDelTotal": 19.9 },
+        { "sector": "Comercio al por Menor", "cantidadEstimada": 4900, "predominancia": "Media", "porcentajeDelTotal": 18.7 },
+        { "sector": "Industria Creativa y Moda", "cantidadEstimada": 3100, "predominancia": "Media", "porcentajeDelTotal": 11.8 },
+        { "sector": "Agroindustria y Alimentos", "cantidadEstimada": 4600, "predominancia": "Media", "porcentajeDelTotal": 17.6 }
+      ],
+      "escaseces": [
+        {
+          "area": "Talento Tech Especializado",
+          "descripcion": "Alta demanda de ingenieros en IA, ciberseguridad y cloud supera la oferta local disponible.",
+          "severidad": "Alta",
+          "poblacionAfectada": "Sector tecnológico regional"
+        },
+        {
+          "area": "Agua Potable (Lago de Chapala)",
+          "descripcion": "Lago de Chapala, principal fuente de abasto, opera al 60% de su capacidad histórica.",
+          "severidad": "Alta",
+          "poblacionAfectada": "Zona Metropolitana: 5 millones"
+        }
+      ],
+      "oportunidades": [
+        {
+          "id": "opp-gdl-001",
+          "titulo": "Centro de Excelencia en IA Aplicada",
+          "sector": "Tecnología / Educación",
+          "descripcion": "Crear un hub de investigación y formación en Inteligencia Artificial con alianza público-privada-universitaria.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "1-3 años",
+          "confianza": 89,
+          "planes": [
+            {
+              "id": "opp-gdl-001-plan-basico",
+              "nombre": "Bootcamp IA Universitario",
+              "presupuestoMinimo": 200000,
+              "presupuestoMaximo": 600000,
+              "empleosGenerados": 5,
+              "tiempoImplementacionMeses": 3,
+              "equipamiento": ["Laboratorio de cómputo 30 estaciones", "GPUs para entrenamiento", "Licencias Cloud AWS/GCP", "Plataforma de cursos online", "Materiales didácticos"]
+            },
+            {
+              "id": "opp-gdl-001-plan-medio",
+              "nombre": "Instituto de IA Aplicada",
+              "presupuestoMinimo": 2000000,
+              "presupuestoMaximo": 6000000,
+              "empleosGenerados": 40,
+              "tiempoImplementacionMeses": 10,
+              "equipamiento": ["Cluster de GPUs NVIDIA A100", "Laboratorio de robótica", "Alianzas con IBM/Google", "Programa de becas", "Centro de transferencia tecnológica"]
+            },
+            {
+              "id": "opp-gdl-001-plan-premium",
+              "nombre": "Campus Internacional de IA",
+              "presupuestoMinimo": 15000000,
+              "presupuestoMaximo": 50000000,
+              "empleosGenerados": 200,
+              "tiempoImplementacionMeses": 28,
+              "equipamiento": ["Edificio propio 5,000 m²", "Supercomputadora regional", "Laboratorios especializados por vertical", "Fondo de investigación USD 10M", "Programa doctoral", "Spin-offs incubados"]
+            }
+          ]
+        },
+        {
+          "id": "opp-gdl-002",
+          "titulo": "Exportación de Software y Nearshoring",
+          "sector": "Tecnología / Comercio",
+          "descripcion": "Aprovechar el boom del nearshoring para posicionar a GDL como destino premium para empresas norteamericanas.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "Inmediato",
+          "confianza": 93,
+          "planes": [
+            {
+              "id": "opp-gdl-002-plan-basico",
+              "nombre": "Agencia de Desarrollo Nearshore",
+              "presupuestoMinimo": 300000,
+              "presupuestoMaximo": 800000,
+              "empleosGenerados": 12,
+              "tiempoImplementacionMeses": 2,
+              "equipamiento": ["Oficina equipada", "Herramientas de gestión remota", "Certificación CMMI nivel 2", "CRM de ventas internacionales", "Plataforma de facturación USD"]
+            },
+            {
+              "id": "opp-gdl-002-plan-medio",
+              "nombre": "Centro de Desarrollo Nearshore Mediano",
+              "presupuestoMinimo": 1500000,
+              "presupuestoMaximo": 5000000,
+              "empleosGenerados": 60,
+              "tiempoImplementacionMeses": 6,
+              "equipamiento": ["Oficina 50 posiciones", "Infraestructura cloud dedicada", "Certificaciones ISO/SOC2", "Programa de retención de talento", "Sala de clientes VIP"]
+            },
+            {
+              "id": "opp-gdl-002-plan-premium",
+              "nombre": "Campus Nearshore Enterprise",
+              "presupuestoMinimo": 10000000,
+              "presupuestoMaximo": 35000000,
+              "empleosGenerados": 400,
+              "tiempoImplementacionMeses": 18,
+              "equipamiento": ["Campus corporativo 200 posiciones", "Fibra dedicada internacional", "Sala de innovación / R&D", "Programa MBA subsidiado", "Certificaciones enterprise (AWS Partner, Google Premier)"]
+            }
+          ]
+        },
+        {
+          "id": "opp-gdl-003",
+          "titulo": "Agritech para Pequeños Productores",
+          "sector": "Tecnología / Agricultura",
+          "descripcion": "Desarrollar soluciones tecnológicas de precisión para productores de Los Altos: riego, trazabilidad y comercialización.",
+          "impactoPotencial": "Medio",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "1-2 años",
+          "confianza": 76,
+          "planes": [
+            {
+              "id": "opp-gdl-003-plan-basico",
+              "nombre": "Kit de Riego Inteligente",
+              "presupuestoMinimo": 50000,
+              "presupuestoMaximo": 180000,
+              "empleosGenerados": 3,
+              "tiempoImplementacionMeses": 2,
+              "equipamiento": ["Sensores de humedad del suelo", "Válvulas automáticas", "Gateway IoT solar", "App de monitoreo móvil"]
+            },
+            {
+              "id": "opp-gdl-003-plan-medio",
+              "nombre": "Plataforma Agritech Cooperativa",
+              "presupuestoMinimo": 500000,
+              "presupuestoMaximo": 1800000,
+              "empleosGenerados": 15,
+              "tiempoImplementacionMeses": 8,
+              "equipamiento": ["Plataforma SaaS agrícola", "Drones de inspección", "Sistema de trazabilidad blockchain", "Marketplace de venta directa", "Módulo de crédito rural"]
+            },
+            {
+              "id": "opp-gdl-003-plan-premium",
+              "nombre": "Ecosistema Agritech Regional",
+              "presupuestoMinimo": 5000000,
+              "presupuestoMaximo": 15000000,
+              "empleosGenerados": 80,
+              "tiempoImplementacionMeses": 20,
+              "equipamiento": ["Centro de datos agropecuarios", "Laboratorio de análisis de suelos", "Planta de empaque y certificación", "Red de distribución refrigerada", "Exportación directa a EUA y Canadá"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monterrey-64000",
+      "pais": "Mexico",
+      "ciudad": "Monterrey",
+      "estado": "Nuevo Leon",
+      "codigoPostal": "64000",
+      "region": {
+        "nombre": "Monterrey Centro",
+        "pais": "Mexico",
+        "estado": "Nuevo Leon",
+        "ciudad": "Monterrey",
+        "codigoPostal": "64000",
+        "tipo": "Urbana Industrial",
+        "poblacion": 1142994,
+        "superficieKm2": 325,
+        "densidadPoblacional": 3517.0,
+        "coordenadas": { "lat": 25.6866, "lng": -100.3161 }
+      },
+      "indicadores": {
+        "pibPerCapitaUsd": 21600,
+        "tasaDesempleo": 3.2,
+        "indiceDesarrolloHumano": 0.85,
+        "gini": 0.41,
+        "tasaAlfabetizacion": 98.7,
+        "coberturaServiciosSalud": 74.8,
+        "accesoAguaPotable": 93.2,
+        "calidadAireAqi": 72,
+        "porcentajePoblacionJoven": 30.1,
+        "tasaCrecimientoPoblacional": 1.8
+      },
+      "recursos": [
+        {
+          "nombre": "Parques Industriales de Clase Mundial",
+          "tipo": "Infraestructura Industrial",
+          "descripcion": "Más de 80 parques industriales con certificaciones internacionales en el área metropolitana.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Conexión Fronteriza con EUA",
+          "tipo": "Infraestructura Comercial",
+          "descripcion": "Cercanía estratégica con Texas; cruces fronterizos de Laredo y McAllen.",
+          "disponibilidad": "Alta"
+        },
+        {
+          "nombre": "Cluster Automotriz y Aeroespacial",
+          "tipo": "Ecosistema Industrial",
+          "descripcion": "Presencia de Kia, Caterpillar, Honeywell y más de 200 empresas Tier 1 y Tier 2.",
+          "disponibilidad": "Alta"
+        }
+      ],
+      "negocios": [
+        { "sector": "Manufactura y Metalurgia", "cantidadEstimada": 9800, "predominancia": "Alta", "porcentajeDelTotal": 35.2 },
+        { "sector": "Servicios Financieros", "cantidadEstimada": 4200, "predominancia": "Media", "porcentajeDelTotal": 15.1 },
+        { "sector": "Comercio al por Mayor y Menor", "cantidadEstimada": 5100, "predominancia": "Media", "porcentajeDelTotal": 18.3 },
+        { "sector": "Logística y Transporte", "cantidadEstimada": 3900, "predominancia": "Media", "porcentajeDelTotal": 14.0 },
+        { "sector": "Construcción e Inmobiliario", "cantidadEstimada": 4850, "predominancia": "Media", "porcentajeDelTotal": 17.4 }
+      ],
+      "escaseces": [
+        {
+          "area": "Agua Potable",
+          "descripcion": "Crisis hídrica severa: presas al 10% en 2022; modelo de abasto insostenible con el crecimiento actual.",
+          "severidad": "Alta",
+          "poblacionAfectada": "Zona Metropolitana: 5.3 millones"
+        },
+        {
+          "area": "Energía Eléctrica",
+          "descripcion": "Alta demanda industrial estresa la red; cortes programados frecuentes durante verano.",
+          "severidad": "Alta",
+          "poblacionAfectada": "Sector industrial y residencial"
+        },
+        {
+          "area": "Diversificación Económica",
+          "descripcion": "Dependencia del sector automotriz y acero genera vulnerabilidad ante ciclos económicos globales.",
+          "severidad": "Media",
+          "poblacionAfectada": "Economía regional"
+        }
+      ],
+      "oportunidades": [
+        {
+          "id": "opp-mty-001",
+          "titulo": "Planta de Energía Solar Industrial",
+          "sector": "Energía / Industria",
+          "descripcion": "Desarrollar capacidad de generación solar a gran escala para abastecer parques industriales y reducir dependencia de la red CFE.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "2-3 años",
+          "confianza": 90,
+          "planes": [
+            {
+              "id": "opp-mty-001-plan-basico",
+              "nombre": "Planta Solar PYME",
+              "presupuestoMinimo": 800000,
+              "presupuestoMaximo": 2500000,
+              "empleosGenerados": 8,
+              "tiempoImplementacionMeses": 5,
+              "equipamiento": ["Paneles monocristalinos 200 kW", "Inversores de red", "Medidores bidireccionales", "Sistema de monitoreo online", "Conexión a CFE neta"]
+            },
+            {
+              "id": "opp-mty-001-plan-medio",
+              "nombre": "Parque Solar Parque Industrial",
+              "presupuestoMinimo": 5000000,
+              "presupuestoMaximo": 15000000,
+              "empleosGenerados": 35,
+              "tiempoImplementacionMeses": 12,
+              "equipamiento": ["Parque solar 2 MW", "Sistema de baterías 1 MWh", "Subestación eléctrica", "SCADA de gestión energética", "Contratos PPA con inquilinos del parque"]
+            },
+            {
+              "id": "opp-mty-001-plan-premium",
+              "nombre": "Planta Solar Utility Scale",
+              "presupuestoMinimo": 40000000,
+              "presupuestoMaximo": 120000000,
+              "empleosGenerados": 150,
+              "tiempoImplementacionMeses": 30,
+              "equipamiento": ["Planta 50 MW", "Sistema de almacenamiento 20 MWh", "Línea de transmisión dedicada", "Centro de control y telemetría", "Certificación REC (Renewable Energy Certificate)"]
+            }
+          ]
+        },
+        {
+          "id": "opp-mty-002",
+          "titulo": "Nearshoring Avanzado y Manufactura 4.0",
+          "sector": "Manufactura / Tecnología",
+          "descripcion": "Posicionar a MTY como hub de Industria 4.0 con robótica, IA industrial y gemelos digitales para empresas en reshoring.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Alta",
+          "horizonteTemporal": "Inmediato",
+          "confianza": 94,
+          "planes": [
+            {
+              "id": "opp-mty-002-plan-basico",
+              "nombre": "Celda de Manufactura Automatizada",
+              "presupuestoMinimo": 1500000,
+              "presupuestoMaximo": 5000000,
+              "empleosGenerados": 15,
+              "tiempoImplementacionMeses": 4,
+              "equipamiento": ["Brazo robótico colaborativo (cobot)", "Sistema de visión artificial", "PLC industrial", "Sensores IIoT", "Software MES básico"]
+            },
+            {
+              "id": "opp-mty-002-plan-medio",
+              "nombre": "Línea de Producción Inteligente",
+              "presupuestoMinimo": 8000000,
+              "presupuestoMaximo": 25000000,
+              "empleosGenerados": 60,
+              "tiempoImplementacionMeses": 14,
+              "equipamiento": ["5 brazos robóticos industriales", "Gemelo digital de la línea", "AGVs (vehículos guiados autónomos)", "ERP integrado", "Sistema de calidad automatizado", "Dashboard de KPIs en tiempo real"]
+            },
+            {
+              "id": "opp-mty-002-plan-premium",
+              "nombre": "Planta de Manufactura 4.0 Completa",
+              "presupuestoMinimo": 60000000,
+              "presupuestoMaximo": 200000000,
+              "empleosGenerados": 400,
+              "tiempoImplementacionMeses": 36,
+              "equipamiento": ["Planta totalmente automatizada", "Centro de control IA", "Laboratorio de I+D integrado", "Gemelo digital de planta completa", "Certificación ISO 45001 / Industry 4.0", "Programa de upskilling para 1,000 operadores"]
+            }
+          ]
+        },
+        {
+          "id": "opp-mty-003",
+          "titulo": "Sistema de Reutilización de Aguas Tratadas",
+          "sector": "Infraestructura Hídrica",
+          "descripcion": "Crear un circuito cerrado de agua para uso industrial con aguas tratadas de PTAR, reduciendo el consumo de agua potable en 30%.",
+          "impactoPotencial": "Alto",
+          "viabilidad": "Media",
+          "horizonteTemporal": "3-5 años",
+          "confianza": 77,
+          "planes": [
+            {
+              "id": "opp-mty-003-plan-basico",
+              "nombre": "Sistema de Reciclaje de Agua en Planta",
+              "presupuestoMinimo": 600000,
+              "presupuestoMaximo": 2000000,
+              "empleosGenerados": 5,
+              "tiempoImplementacionMeses": 6,
+              "equipamiento": ["Planta de tratamiento terciario 5 L/s", "Filtros de membrana", "Sistema de cloración UV", "Red interna de agua tratada", "Medidores inteligentes"]
+            },
+            {
+              "id": "opp-mty-003-plan-medio",
+              "nombre": "Red de Agua Tratada para Parque Industrial",
+              "presupuestoMinimo": 5000000,
+              "presupuestoMaximo": 15000000,
+              "empleosGenerados": 25,
+              "tiempoImplementacionMeses": 18,
+              "equipamiento": ["PTAR parque industrial 50 L/s", "Red de distribución dual", "Sistema SCADA hídrico", "Laboratorio de calidad", "Estación de bombeo presurizada"]
+            },
+            {
+              "id": "opp-mty-003-plan-premium",
+              "nombre": "Circuito Hídrico Industrial Municipal",
+              "presupuestoMinimo": 25000000,
+              "presupuestoMaximo": 80000000,
+              "empleosGenerados": 100,
+              "tiempoImplementacionMeses": 40,
+              "equipamiento": ["PTAR 500 L/s", "Tubería de distribución 50 km", "Centro de control hídrico", "Sistema de telemetría IoT", "Planta de osmosis inversa de respaldo"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
