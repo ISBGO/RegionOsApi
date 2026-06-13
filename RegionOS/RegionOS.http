@@ -1,0 +1,6 @@
+@RegionOS_HostAddress = http://localhost:5273
+
+GET {{RegionOS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
